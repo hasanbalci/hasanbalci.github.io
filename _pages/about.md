@@ -19,7 +19,7 @@ I recently completed my postdoctoral research at the <a href="https://www.ncbi.n
 </div>
 
 <div style="text-align: justify; margin-bottom: 5px">
-My research interests lie at the intersection of graph visualization, graph algorithms, and computational biology. I develop computational and interactive methods for representing, analyzing, and visualizing complex networks, with a particular focus on biological networks and pathway maps. I combine graph-based methods with AI-assisted and human-in-the-loop approaches to support biological knowledge curation and interpretation. I am also interested in knowledge graphs and graph-based approaches to scientific data integration and analysis.
+My research interests lie at the intersection of graph visualization, graph algorithms, and bioinformatics. I develop computational and interactive methods for representing, analyzing, and visualizing complex networks, with a particular focus on biological networks and pathway maps. I combine graph-based methods with AI-assisted and human-in-the-loop approaches to support biological knowledge curation and interpretation. I am also interested in knowledge graphs and graph-based approaches to scientific data integration and analysis.
 </div>
 
 <div style="text-align: justify; margin-bottom: 5px">
