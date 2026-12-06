@@ -11,7 +11,7 @@ nav_order: 3
   <li style="padding-bottom: 5px">
   <em>Systems biology graphical notation: activity flow language level 1 version 1.3</em><br>
   <b>H. Balci</b>, A. Rougny, L. Ladeira, H. Mi, …, T. Czauderna, and A. Luna<br>
-  Journal of Integrative Bioinformatics, 20250082, 2026. DOI: <a target="_blank" href="https://doi.org/10.1515/jib-2025-0082">10.1515/jib-2025-0082</a>
+  Journal of Integrative Bioinformatics, 23(1), pp.20250082, 2026. DOI: <a target="_blank" href="https://doi.org/10.1515/jib-2025-0082">10.1515/jib-2025-0082</a>
   </li>
   <li style="padding-bottom: 5px">
   <em>HySE: a force-directed layout algorithm for directed and mixed graphs</em><br>
@@ -31,7 +31,7 @@ nav_order: 3
   <li style="padding-bottom: 5px">
   <em>Systems biology graphical notation: process description language level 1 version 2.1</em><br>
   <b>H. Balci</b>, A. Rougny, R. Overall, I. Balaur, …, U. Dogrusoz, and A. Luna<br>
-  Journal of Integrative Bioinformatics, 20250018, 2026. DOI: <a target="_blank" href="https://doi.org/10.1515/jib-2025-0018">10.1515/jib-2025-0018</a>
+  Journal of Integrative Bioinformatics, 23(1), pp.20250018, 2026. DOI: <a target="_blank" href="https://doi.org/10.1515/jib-2025-0018">10.1515/jib-2025-0018</a>
   </li>
   <li style="padding-bottom: 5px">
   <em>Building Immune Digital Twins: An International and Transdisciplinary Community Effort</em><br>
